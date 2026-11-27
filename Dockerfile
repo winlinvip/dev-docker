@@ -52,6 +52,8 @@ RUN apt-get install -y git gcc
 # Please update this comment when refreshing cached dependencies such as st, OpenSSL, FFmpeg, libsrtp, or libsrt.
 # 2026-10-29: refreshed for st, FFmpeg, libsrt 1.5.6 and the patches changed since 2026-08-07, which SRS CI
 # found with trunk/scripts/check_build_cache.sh.
+# 2026-11-27: refreshed for libsrt 1.5.6 built with bonding (socket groups), which SRS 8 develop builds with the
+# options in trunk/auto/srt_options.sh and keeps in objs/<platform>/3rdparty/srt/srs-options.txt.
 RUN mkdir -p /usr/local/srs-cache
 RUN cd /usr/local/srs-cache && git clone https://github.com/ossrs/srs.git
 # Setup the SRS trunk as workdir.
